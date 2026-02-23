@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quava AI</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#00ff99">
+</head>
+<body>
+
+<div id="splash">
+<h1>Quava AI</h1>
+<p>Developer Mohamed_Uncle</p>
+</div>
+
+<header>
+<img src="logo-192.png" class="logo">
+<h2>Quava AI</h2>
+<p class="dev">Developer Mohamed_Uncle | Developer Quava AI</p>
+
+<div class="buttons">
+<a href="QuavaAI.apk" download class="download-btn">⬇ Download APK</a>
+<button onclick="toggleTheme()">🌙 تغيير الوضع</button>
+<button id="installBtn" style="display:none;">📲 تثبيت التطبيق</button>
+</div>
+</header>
+
+<div class="chat-container">
+<div id="chat-box"></div>
+
+<div class="input-area">
+<input type="text" id="user-input" placeholder="اكتب سؤالك هنا...">
+<button id="send-btn">إرسال</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
